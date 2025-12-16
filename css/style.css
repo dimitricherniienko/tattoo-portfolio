@@ -16,15 +16,15 @@ header {
 }
 
 header h1 {
-  font-size: 48px;
+  font-size: 60px;      /* было 48px */
   margin-bottom: 12px;
   letter-spacing: 4px;
-  font-weight: 600;
+  font-weight: 700;     /* чуть жирнее */
 }
 
 header p {
   color: #888;
-  font-size: 14px;
+  font-size: 18px;
   letter-spacing: 1px;
   text-transform: uppercase;
 }
@@ -51,7 +51,7 @@ h2 {
 
 .gallery img {
   width: 100%;
-  height: 100%;
+  height: 450px;
   object-fit: cover;
   border-radius: 8px;
   cursor: pointer;
